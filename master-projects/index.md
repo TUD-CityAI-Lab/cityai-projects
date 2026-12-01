@@ -35,6 +35,8 @@ The ideal student for an MSc project at the CityAI Lab has the following profile
 {: #opportunities}
 The information below provides research directions that would fit within CityAI Lab and the person to get in contact with.
 
+{% include_relative _opportunity-pedestrian-policy.md %}
+{% include_relative _opportunity-bicycle-infrastructure-investments.md %}
 {% include_relative _opportunity-broad-prosperity.md %}
 {% include_relative _opportunity-rotterdam-traffic-noise.md %}
 {% include_relative _opportunity-garbage-perception.md %}
