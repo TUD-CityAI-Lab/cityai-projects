@@ -6,7 +6,7 @@ Maintain https://www.cityai-lab.nl/ from this Jekyll repository. Use British Eng
 
 - **Highlights agent:** read `.agents/skills/cityai-highlights/SKILL.md` when adding or updating landing-page news about papers, graduations or lab events.
 - **MSc projects agent:** read `.agents/skills/cityai-msc-projects/SKILL.md` when adding, editing, removing or changing the status of MSc opportunities/projects, or maintaining their student profiles and active Team membership.
-- For an MSc graduation, use both skills: publish the highlight, move the project to Finished projects, and remove the student's active MSc Team card in one coordinated change.
+- When an MSc project finishes, move it to Finished projects and remove the student's active MSc Team card. Ask whether the owner would like a graduation highlight unless they have already answered. Use both skills when a highlight is requested, and publish it with the project transition if the facts and image are ready.
 
 These are specialist roles and reusable instructions; they do not create background processes or scheduled agents. Select the relevant role from the user's task. Read the named skill directly if repository skill discovery is unavailable.
 

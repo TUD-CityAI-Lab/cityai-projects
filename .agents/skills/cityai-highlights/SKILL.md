@@ -13,7 +13,7 @@ Use the supplied description, paper link/DOI or thesis link to identify the even
 
 Write a descriptive heading and normally 60–120 words in British English. Lead with what happened, explain the research question and contribution in accessible terms, and link the paper/thesis when available. Use a warm but restrained tone for graduations. Mention honours only when supplied or verified. Do not call a preprint a published journal paper or claim open access without checking.
 
-Place the complete new `.row.highlight-item` in `index.html` under Highlights, in descending event-date order. Follow this existing structure, substituting real facts:
+Place the complete new `.row.highlight-item` inside the `highlight_content` block in `index.html`, in descending event-date order. Separate adjacent rows with `<!-- next-highlight -->`. The homepage renders the latest eight rows above the collapsible Highlight archive. Follow this existing structure, substituting real facts:
 
 ```html
 <div class="row highlight-item">
@@ -49,6 +49,6 @@ Save the image locally and follow the shared image rules. Preview both columns a
 
 ## Graduation handoff
 
-For an MSc graduation, also read `../cityai-msc-projects/SKILL.md`. If the project is ongoing, move its existing include to Finished projects and remove the student's active MSc Team card as part of the same commit. If already finished, verify it rather than duplicating the transition. Retain the finished project/contact card and historical assets. Do not apply MSc Team removal rules to PhD graduations or other roles.
+For a requested MSc graduation highlight, also read `../cityai-msc-projects/SKILL.md`. If the project is ongoing and the highlight is ready, move its existing include to Finished projects and remove the student's active MSc Team card as part of the same commit. If the highlight needs more facts or an image, complete the project and Team updates first. If the status change is already live, verify it and publish the highlight separately. Retain the finished project/contact card and historical assets. Do not apply MSc Team removal rules to PhD graduations or other roles.
 
 Validate, publish and verify using the shared workflow. Report the live highlight and any associated MSc transition.

@@ -48,9 +48,15 @@ For an ongoing student, add a contact card in the project fragment using their r
 
 Add one complete `.col` in the active Master students grid in `index.html`, outside HTML comments. Follow existing `.card.team-card`, `.card-img-top`, `.card-body`, `.card-title` and `.card-text` classes. Link the name with `.stretched-link` to `{{ 'master-projects/#stable-project-id' | relative_url }}` and use `Master student` as the role. Include accurate alt text on the portrait.
 
-On completion, move the original include exactly once to Finished projects, near recent completions where the date is known. Preserve its anchor, contact card, portrait and historical links. Remove the whole corresponding active Team `.col`; do not merely hide it in a comment. Add a verified completion month/thesis link when available, but do not invent results. A graduation announcement is added only when graduation is requested or confirmed; then use `../cityai-highlights/SKILL.md` as well.
+On completion, move the original include exactly once to Finished projects, near recent completions where the date is known. Preserve its anchor, contact card, portrait and historical links. Remove the whole corresponding active Team `.col`; do not merely hide it in a comment. Add a verified completion month or thesis link when available.
 
 On removal, removing the include unpublishes the project. Keep the underlying fragment and assets by default as an archive. Delete them only when explicitly requested and after checking other references. Never remove a shared portrait or image still used by another project, Team member or highlight.
+
+## Offer a graduation highlight
+
+When the owner confirms a project is finished, ask whether they would like a graduation highlight unless they have already answered. Carry out the project and Team updates while the highlight decision or details are pending. If several students finish together, ask once and let the owner say which students to feature.
+
+If the owner wants a highlight, use `../cityai-highlights/SKILL.md`. Ask for a few pointers, such as the defence month, the main contribution or finding, and a thesis link or defence photograph. Reuse verified details already available. Draft the highlight from those facts and publish it under the repository publishing contract. If the project transition has already been published, verify it and publish the highlight as a follow-up.
 
 ## Verify the linked state
 
