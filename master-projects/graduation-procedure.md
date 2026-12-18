@@ -4,6 +4,7 @@ title: "Graduation procedure"
 ---
 
 <ul class="nav project-nav col-12 col-lg-auto me-lg-auto mb-2">
+  <li><a href="#supervision" class="nav-link px-2">Supervision</a></li>
   <li><a href="#before-the-kick-off-meeting" class="nav-link px-2">Before kick-off</a></li>
   <li><a href="#graduation-club-meetings" class="nav-link px-2">Graduation club</a></li>
   <li><a href="#kick-off-meeting" class="nav-link px-2">Kick-off</a></li>
@@ -20,6 +21,23 @@ title: "Graduation procedure"
 ## Graduation procedure
 The full procedure of the graduation process can be found on the [TPM's graduation portal](https://www.tudelft.nl/en/student/faculties/tpm-student-portal/education/master/graduation-portal#c1708555){:target="_blank"} for EPA and CoSEM and on [CETG's graduation portal](https://www.tudelft.nl/studenten/faculteiten/citg-studentenportal/onderwijs/master/transport-infrastructure-logistics/programme-2025-2026/5-thesis-and-graduation){:target="_blank"} for TIL. But as details in this procedure may vary across committee chairs, I'm sharing mine below. 
 Please note that this is not an official document, and the official procedure should be followed in case of discrepancies:
+
+### Supervision
+{: #supervision}
+
+**Internal vs external projects**
+
+For internal projects, your TU Delft supervision team provides the day-to-day supervision. For external projects, the hosting company or institute is primarily responsible for your day-to-day supervision. Internal projects tend to be more academically oriented, whereas external projects tend to be more practically oriented.
+
+**Supervisory roles**
+
+I can act as either your first or second supervisor. When I am your first supervisor, I can and usually do chair your graduation committee as well. The main difference between the two supervisory roles is the intensity of my involvement.
+
+- **First supervisor:** As your first supervisor, I am involved throughout your MSc project and am your first point of contact at TU Delft. We regularly discuss your progress, research approach and any challenges you encounter. For internal projects, we typically meet **every other week**. For external projects, we typically meet **once a month**.
+- **Second supervisor:** As your second supervisor, I take a more advisory role. For both internal and external projects, I am involved at the **formal milestones** (kick-off, mid-term, greenlight and defence) and, upon request, whenever my specific expertise is needed.
+- **Advisors:** Postdoctoral researchers and PhD candidates may join the supervision team as advisors when their research and expertise closely align with your MSc project. When involved, they typically provide a substantial part of the day-to-day supervision. However, the formal responsibility for supervision remains with the first and second supervisors.
+
+The meeting frequencies mentioned above are indicative and can be adjusted depending on your needs and the preferences of those involved.
 
 ### Before the kick-off meeting
 {: #before-the-kick-off-meeting} 
