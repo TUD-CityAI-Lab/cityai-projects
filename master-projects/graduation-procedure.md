@@ -5,6 +5,7 @@ title: "Graduation procedure"
 
 <ul class="nav project-nav col-12 col-lg-auto me-lg-auto mb-2">
   <li><a href="#before-the-kick-off-meeting" class="nav-link px-2">Before kick-off</a></li>
+  <li><a href="#graduation-club-meetings" class="nav-link px-2">Graduation club</a></li>
   <li><a href="#kick-off-meeting" class="nav-link px-2">Kick-off</a></li>
   <li><a href="#mid-term-meeting" class="nav-link px-2">Mid-term</a></li>
   <li><a href="#greenlight-meeting" class="nav-link px-2">Greenlight</a></li>
@@ -24,6 +25,15 @@ Please note that this is not an official document, and the official procedure sh
 {: #before-the-kick-off-meeting} 
 - To have a succesful kick-off meeting, the student should have a clear research proposal. But, of course, not everything can be known at this stage. The moment to have a kick-off meeting is when the main ideas are clear. This means that the student should have a clear idea of the research questions, the methods and data to be used, and the expected results. The student should also have a clear idea of the timeline and the resources needed for the research (feasibility) as well as have a clear idea of the expected contribution to the field and how it fits into the MSc programme's objectives. 
 - It is highly recommended to discuss a first draft of the research proposal with each member of the committee before the kick-off meeting. This will help to get everyone on the same page and to avoid misunderstandings. 
+
+### CityAI Lab graduation club meetings
+{: #graduation-club-meetings}
+
+The CityAI Lab graduation club meetings are informal gatherings where you can get to know fellow MSc students working on related research topics. The idea is to share knowledge and experiences, discuss challenges and learn from each other.
+
+As a group, you can decide how often to meet and which topics to discuss. Last year, the meetings took place roughly once a month.
+
+**I expect all my MSc students to attend these meetings.** Besides being beneficial to you, they also allow me to supervise students more efficiently, as we can address common questions and challenges collectively.
 
 ### Kick-off meeting
 {: #kick-off-meeting}
